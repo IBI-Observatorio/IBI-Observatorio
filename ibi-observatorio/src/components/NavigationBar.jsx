@@ -24,6 +24,7 @@ const NavigationBar = () => {
     { name: 'Conceitos', href: '#concepts' },
     { name: 'Aplicações', href: '#applications' },
     { name: 'Apoiadores', href: '#sponsors' },
+    { name: 'Dados via IA', href: 'https://dados.ibi-observatorio.org/inscricao', isExternal: true },
     { name: 'Contato', href: '#contact' },
   ];
 

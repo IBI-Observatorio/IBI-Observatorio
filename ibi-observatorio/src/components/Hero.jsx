@@ -100,6 +100,21 @@ const Hero = () => {
               <ArrowUpRight className="w-5 h-5" />
             </motion.a>
 
+            <motion.a
+              href="https://dados.ibi-observatorio.org/inscricao"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="bg-gradient-to-r from-ibi-green to-ibi-blue text-white px-8 py-4 rounded-full font-semibold text-lg hover:shadow-2xl hover:scale-105 transition-all duration-300 inline-flex items-center gap-2"
+              initial={{ opacity: 0, scale: 0.5 }}
+              animate={{ opacity: 1, scale: 1 }}
+              transition={{ duration: 0.5, delay: 0.85 }}
+              whileHover={{ scale: 1.05 }}
+              whileTap={{ scale: 0.95 }}
+            >
+              Dados via IA
+              <ArrowUpRight className="w-5 h-5" />
+            </motion.a>
+
             <motion.button
               onClick={scrollToConceptos}
               className="border border-white/20 text-gray-200 px-7 py-4 rounded-full font-medium hover:bg-white/5 transition-all duration-300"
