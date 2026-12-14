@@ -4,5 +4,8 @@ buildCommand = "npm run build"
 
 [deploy]
 startCommand = "npx serve dist -s -l $PORT"
+# Sem isto o Railway troca a versão antes de saber se a nova responde.
+healthcheckPath = "/"
+healthcheckTimeout = 120
 restartPolicyType = "on_failure"
 restartPolicyMaxRetries = 3
